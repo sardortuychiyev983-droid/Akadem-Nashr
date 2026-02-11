@@ -1,0 +1,254 @@
+/* roboto-condensed-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto Condensed";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/roboto-condensed-v31-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-condensed-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto Condensed";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/roboto-condensed-v31-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-condensed-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Roboto Condensed";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/roboto-condensed-v31-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+body {
+  font-family: "Roboto Condensed", cursive;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding-left: 50px;
+  padding-right: 50px;
+  margin: 0px auto;
+}
+header {
+  border-top: 5px solid #ff7500;
+  padding: 16px 0px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+nav ul li a {
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #000000;
+}
+.btn {
+  background-color: #ff7500;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+.btn:active {
+  background-color: red;
+  font-size: 22px;
+  padding: 10px 20px;
+}
+.hero {
+  background-color: #252420;
+  padding: 40px;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+}
+.line {
+  margin-top: 40px;
+  width: 80px;
+  height: 3px;
+  background-color: #ff7500;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+.hero_info {
+  font-weight: bold;
+  font-style: 40px;
+  color: #ffff;
+  width: 400px;
+  margin-bottom: 24px;
+}
+.hero_info_description {
+  color: #ffff;
+  width: 400px;
+  margin: 32px 0;
+}
+.hero-img {
+  margin-bottom: -140px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.why akademNashr {
+  margin-top: 147px;
+  margin-bottom: 16opx;
+}
+.whyAkademNashr-title {
+  width: 435px;
+  font-weight: bold;
+  line-height: 120%;
+  font-size: 72;
+  margin-bottom: 72px;
+}
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #1c1c1c;
+  padding: 40px;
+  border-radius: 16px;
+  color: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.highlight {
+  color: #ff8a00;
+  font-weight: 700;
+}
+
+.content button {
+  margin-top: 10px;
+  padding: 12px 26px;
+  background: #ff8a00;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.image img {
+  border-radius: 14px;
+  width: 440px;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #1c1c1c;
+  padding: 40px;
+  border-radius: 16px;
+  color: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.highlight {
+  color: #ff8a00;
+  font-weight: 700;
+}
+
+.content button {
+  margin-top: 10px;
+  padding: 12px 26px;
+  background: #ff8a00;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.image img {
+  border-radius: 14px;
+  width: 440px;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+footer {
+  background-color: #e9e9e9;
+  padding: 56px 0;
+}
+.footer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 40px;
+}
+.socials {
+  display: flex;
+  gap: 22px;
+}
+footer ul {
+  list-style: none;
+}
+.footer-lists {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 64px;
+}
+.footer-lists ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer-lists ul li a {
+  text-decoration: none;
+  color: #252420;
+}
